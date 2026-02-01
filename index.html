@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W.G.H.S v4.0 | SystemAdmin-X</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap');
+        
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #0a0a0a;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        /* Arka plan efekti */
+        body::before {
+            content: "";
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,68,0,0.05) 0%, rgba(0,0,0,0) 70%);
+            z-index: -1;
+        }
+
+        .container {
+            background: rgba(20, 20, 20, 0.9);
+            padding: 50px;
+            border-radius: 20px;
+            border: 2px solid #ff4400;
+            box-shadow: 0 0 50px rgba(255, 68, 0, 0.3);
+            text-align: center;
+            max-width: 600px;
+            width: 90%;
+        }
+
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 3rem;
+            color: #ff4400;
+            text-shadow: 0 0 20px #ff4400;
+            margin: 0 0 10px 0;
+        }
+
+        p.subtitle {
+            font-size: 1.1rem;
+            color: #888;
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+        }
+
+        .btn-group {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .btn {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: all 0.4s ease;
+            border: 1px solid rgba(255, 68, 0, 0.3);
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        /* Türkçe Buton Stili */
+        .btn-tr {
+            background: #ff4400;
+            color: #fff;
+        }
+
+        /* İngilizce Buton Stili */
+        .btn-en {
+            background: transparent;
+            color: #ff4400;
+            border: 2px solid #ff4400;
+        }
+
+        .btn:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(255, 68, 0, 0.4);
+            background: #fff;
+            color: #000;
+            border-color: #fff;
+        }
+
+        .btn span {
+            font-size: 0.7rem;
+            margin-top: 8px;
+            font-weight: normal;
+            opacity: 0.8;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 0.8rem;
+            color: #444;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>W.G.H.S v4.0</h1>
+        <p class="subtitle">WINDOWS GAMING HOMEWORK STATION</p>
+        
+        <div class="btn-group">
+            <a href="WGS_Turkce.zip" class="btn btn-tr">
+                TÜRKÇE İNDİR
+                <span>Full v4.0 Sürümü</span>
+            </a>
+
+            <a href="WGS_English.zip" class="btn btn-en">
+                ENGLISH VER.
+                <span>Full v4.0 Version</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="footer">
+        DEVELOPED BY SYSTEMADMIN-X | 2026
+    </div>
+
+</body>
+</html>
